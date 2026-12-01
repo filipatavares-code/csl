@@ -8,7 +8,8 @@
       <name>Filipa Wahren</name>
     </author>
     <category citation-format="note"/>
-    <updated>2026-12-01T12:45:00+00:00</updated>
+    <updated>2026-12-01T13:00:00+00:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
 
   <locale xml:lang="de">
@@ -103,7 +104,7 @@
     <layout>
       <choose>
         <if type="article-journal article-magazine" match="any">
-          <group delimiter=": ">
+          <group delimiter=": " suffix=".">
             <text macro="author-bib"/>
             <group delimiter="; ">
               <text variable="title"/>
@@ -117,11 +118,10 @@
               </group>
             </group>
           </group>
-          <text value="."/>
         </if>
 
         <else-if type="chapter paper-conference" match="any">
-          <group delimiter=": ">
+          <group delimiter=": " suffix=".">
             <text macro="author-bib"/>
             <group delimiter="; ">
               <text variable="title"/>
@@ -136,11 +136,10 @@
               </group>
             </group>
           </group>
-          <text value="."/>
         </else-if>
 
         <else-if type="entry-encyclopedia entry-dictionary" match="any">
-          <group delimiter=": ">
+          <group delimiter=": " suffix=".">
             <text macro="author-bib"/>
             <group delimiter="; ">
               <text variable="title" prefix="(Art.) "/>
@@ -155,7 +154,6 @@
               </group>
             </group>
           </group>
-          <text value="."/>
         </else-if>
 
         <else-if type="article-newspaper" match="any">
@@ -190,14 +188,13 @@
         </else-if>
 
         <else>
-          <group delimiter=": ">
+          <group delimiter=": " suffix=".">
             <text macro="author-bib"/>
             <group delimiter="; ">
               <text variable="title"/>
               <text macro="publisher-info"/>
             </group>
           </group>
-          <text value="."/>
         </else>
       </choose>
     </layout>
